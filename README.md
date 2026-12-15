@@ -6,8 +6,8 @@
 
 <h3 align="center">米山賢伸 / sh-sunfaded</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼CS学生。公開ツールと本番運用APIを軸に、<br>
-  AIエージェント・システムソフトウェア・言語設計と多角的に横断する。専門は言語処理系と低レイヤー。<br>
+  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを作る。<br>
+  専門は言語処理系と低レイヤー。実装は、言語処理系・OS周り・GPU描画まで自分で書く。<br>
  座右の銘は、得体の知れない優れた概念は凡人の枷になる。Zennにて技術発信、バグバウンティでも活動中。
 </p>
 
@@ -37,7 +37,7 @@
 | [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを読み取り専用MCPコネクタ化。19工具、保安家規8箇条 | TypeScript / WebExtension |
 | [hotaru](https://github.com/sh-sunfaded/hotaru) | リクエストヘッダー観測MCPツール（rinka小型版） | TypeScript |
 | [雪月花 sekka/izayoi/pytoka](https://github.com/sh-sunfaded/sekka) | メモリフォレンジック＆リリース監査ツール群。PyPI往復検証 | Python |
-| [memory_api](https://github.com/sh-sunfaded/memory-api-on-sakura) | AIエージェント向け記憶REST API。本番運用中 | TS / Hono / PostgreSQL |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つきで、さくらのVPSで運用中 | TS / Hono / PostgreSQL |
 | [int_api / hunt_api](https://github.com/sh-sunfaded/int_api) | Intigriti / IssueHunt APIのMCP中継（Vercel常在） | TypeScript単ファイル |
 
 ---

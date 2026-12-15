@@ -9,10 +9,10 @@
 
 ##  Skills
 ### Programing Languages 
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=9&i=c,cpp,csharp,python,ts,rust,scala" />   
+<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=9&i=c,cpp,c#,python,ts,rust,scala" />   
 
 ### Frontend Development
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=9&i=react,laminar" />   
+<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=9&i=react" />   
 
 ### Backend Development
 <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=15&i=nextjs,vite" />  

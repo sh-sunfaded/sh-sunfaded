@@ -30,15 +30,16 @@
 
 ## 🧰 Open Source Tools — 公開ツール群
 
-実際に自分で活用しているレベルのツールを公開中。すべて機械検査・往復検証つき。
+自分で活用しているツールを公開中。検証を重視して作っています。
 
 | ツール | 概要 | 技術 |
 |:---|:---|:---|
 | [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを読み取り専用MCPコネクタ化。19工具、保安家規8箇条 | TypeScript / WebExtension |
 | [hotaru](https://github.com/sh-sunfaded/hotaru) | リクエストヘッダー観測MCPツール（rinka小型版） | TypeScript |
-| [雪月花 sekka/izayoi/pytoka](https://github.com/sh-sunfaded/sekka) | メモリフォレンジック＆リリース監査ツール群。PyPI往復検証 | Python |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PE の例外メタデータ（.pdata）から関数境界を復元し、unwind 情報を検証する静的解析ツール。対象を実行せずオフラインで動く | Python |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
+| [Toka](https://github.com/sh-sunfaded/Toka) | KONN 形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つきで、さくらのVPSで運用中 | TS / Hono / PostgreSQL |
-| [int_api / hunt_api](https://github.com/sh-sunfaded/int_api) | Intigriti / IssueHunt APIのMCP中継（Vercel常在） | TypeScript単ファイル |
 
 ---
 
@@ -48,9 +49,8 @@
 
 | プロジェクト | 何なのか | 状況 |
 |:---|:---|:---|
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU-accelerated ターミナルエミュレータ（alacritty完全再現） | Scala Native開発中 |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU描画のターミナルエミュレータ（alacritty との機能パリティを目標） | Scala Native開発中 |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク診断CLI（eBPF単一バイナリ） | 実装済み |
-| [solfege](https://github.com/sh-sunfaded/solfege) | Scala Nativeゲーム向け単一言語UIフレームワーク | 設計〜実装中！ |
 
 ---
 

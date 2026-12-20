@@ -40,18 +40,18 @@
 | [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PE の例外メタデータ（.pdata）から関数境界を復元し、unwind 情報を検証する静的解析ツール。対象を実行せずオフラインで動く | Python |
 | [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
 | [Toka](https://github.com/sh-sunfaded/Toka) | アーカイブ形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つきで、さくらのVPSで運用中 | TS / Hono / PostgreSQL |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク ワンショット診断CLI。単一ネイティブバイナリ、v0.1.0リリース済み | Scala Native |
 
 ---
 
-## Now Building — いま走らせてるプロジェクト
+## Projects — 自分のプロジェクト
 
-並行運用中。最近の注力どころ：
+自分で作って運用しているプロジェクト：
 
 | プロジェクト | 何なのか | 状況 |
 |:---|:---|:---|
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つき | 本番運用中（さくらのVPS） |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU描画のターミナルエミュレータ（alacritty との機能パリティを目標） | Scala Native開発中 |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク診断CLI（eBPF単一バイナリ） | 実装済み |
 
 ---
 

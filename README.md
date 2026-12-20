@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h3 align="center">米山賢伸 (sh-sunfaded)</h3>
+<h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
   東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを作る。
   専門は言語処理系と低レイヤー。<br>

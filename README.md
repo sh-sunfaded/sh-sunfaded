@@ -7,7 +7,7 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 <h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを作る。
+  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを開発中。
   専門は言語処理系と低レイヤー。<br>
   座右の銘は、得体の知れない優れた概念は凡人の枷になる。Zennにて技術発信、バグバウンティでも活動中。
 </p>
@@ -32,7 +32,7 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 ## Open Source Tools — 公開ツール群
 
-自分で活用しているツールを公開中。検証を重視して作っています。セキュリティ研究やアンチチートの文脈で開発しているものも含みます。
+自分で活用しているツールを公開中。検証を重視して作っています。
 
 | ツール | 概要 | 技術 |
 |:---|:---|:---|
@@ -61,7 +61,7 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 代表作はコマンドを1つ打てば動きを確認できます。
 
 ```sh
-# Mikoto: この環境で何が使えるかを判定（数秒で完了）
+# Mikoto: この環境で何が使えるかを判定（nix環境を前提とします）
 nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
 mikoto probe
 ```

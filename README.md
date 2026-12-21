@@ -55,40 +55,20 @@
 
 ---
 
+## Try it — すぐ触れる
+
+代表作はコマンドを1つ打てば動きを確認できます。
+
+```sh
+# Mikoto: この環境で何が使えるかを判定（数秒で完了）
+nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
+mikoto probe
+
+# memory_api: 本番の生存確認
+curl https://memory-api-jp.duckdns.org/healthz
+# => {"status":"ok","db":"ok"}
+```
+
+---
+
 ## Writing & Community
-
-- **Zenn**: [sunfaded](https://zenn.dev/sunfaded) — 「なぜRustを止めてScala Nativeを選んだか」など技術的意思決定を公開
-- **バグバウンティ**: IssueHunt（国内） + Intigriti（EU）で活動中。レポート提出済み
-- **受託**: AI環境の入口診断・読み取り専用MCPコネクタ構築を受付中
-
----
-
-## Tech Stack
-
-幅広く触る。最近の主戦場は **Scala / C# / TypeScript**。
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?theme=dark&perline=10&i=scala,rust,ts,react,nextjs,python,c,cpp,java,kotlin" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?theme=dark&perline=10&i=nix,linux,bash,docker,vercel,postgres,git,githubactions" />
-</p>
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sh-sunfaded&show_icons=true&theme=dracula&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sh-sunfaded&layout=compact&theme=dracula&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sh-sunfaded&theme=dracula&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <em>お仕事のご相談、技術の話、なんでもお気軽に。</em><br>
-  ポートフォリオ: <a href="https://myweb-six-self.vercel.app/">myweb-six-self.vercel.app</a>
-</p>

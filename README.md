@@ -1,4 +1,5 @@
-successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f)
+[English](README.en.md) | 日本語
+
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;24%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />

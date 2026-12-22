@@ -39,11 +39,13 @@
 |:---|:---|
 | [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作する読み取り専用MCPコネクタ |
 | [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxの通信を記録するrinkaを補助するMCPツール |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | 実行ファイルを静的解析ツール |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | メモリダンプを比較ツール |
-| [Toka](https://github.com/sh-sunfaded/Toka) | 圧縮イメージの静的展開ツール |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PEの例外テーブル(.pdata)から関数境界・例外ハンドラを静的解析 |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | 複数時点のメモリダンプを比較し、静的・一時的に書き換わる・暗号化領域を分類 |
+| [Toka](https://github.com/sh-sunfaded/Toka) | KONN形式イメージを、自己復号パッカーとVM展開まで静的・オフラインで展開 |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリーク診断ツール |
 | [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロで表現するCSSライブラリ |
+
+Sekka・izayoi・Tokaの「雪月花」3工具は、izayoiで変化点を特定→Tokaで展開→Sekkaで関数表を引き、メモリフォレンジックの流れで連携します。
 
 ---
 

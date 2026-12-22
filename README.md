@@ -35,15 +35,15 @@
 
 自分で活用しているツールを公開中。検証を重視して作っています。
 
-| ツール | 概要 | 技術 |
-|:---|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作するツール | TypeScript |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | 通信の内容を調べるツール | TypeScript |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | 実行ファイルを解析するツール | Python |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | メモリの状態を調べるツール | Python |
-| [Toka](https://github.com/sh-sunfaded/Toka) | 圧縮データを取り出すツール | Python |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | メモリの漏れを調べるツール | Scala |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 白黒だけで作るCSSライブラリ | CSS |
+| ツール | 説明 |
+|:---|:---|
+| [rinka](https://github.com/sh-sunfaded/rinka) | TypeScript製、Firefoxを操作する読み取り専用MCPコネクタ |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | TypeScript製、Firefoxの通信を記録するMCPツール |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | Python製、実行ファイルを静的に解析するツール |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | Python製、メモリダンプを比較するツール |
+| [Toka](https://github.com/sh-sunfaded/Toka) | Python製、圧縮イメージを静的に展開するツール |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリークを診断する単一バイナリ |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロCSSライブラリ |
 
 ---
 
@@ -53,13 +53,13 @@
 
 品質検査: SonarCloud（SonarQube Cloud）で静的解析と Quality Gate を運用
 
-| プロジェクト | 何なのか | 状況 |
+| プロジェクト | 説明 | 状況 |
 |:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIのための記憶API | 運用中 |
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | ターミナルエミュレータ | 開発中 |
-| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | 自作のプログラミング言語 | 開発中 |
-| [statute_city](https://github.com/sh-sunfaded/statute_city) | 法を書いて街づくりするゲーム | 開発中 |
-| [zuse](https://github.com/sh-sunfaded/zuse) | ドイツ語でプログラムするツール | 開発中 |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | TypeScript製、AIの記憶を保存するREST API | 運用中 |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製GPU描画ターミナルエミュレータ | 開発中 |
+| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | Scala 3製、自作プログラミング言語 | 開発中 |
+| [statute_city](https://github.com/sh-sunfaded/statute_city) | Unity/C#製、法律を書いて街づくりするゲーム | 開発中 |
+| [zuse](https://github.com/sh-sunfaded/zuse) | Scala 3製、ドイツ語を実行する処理系 | 開発中 |
 
 ---
 

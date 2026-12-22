@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;24%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;25%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />
   </a>
 </p>
 
@@ -43,6 +43,7 @@
 | [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
 | [Toka](https://github.com/sh-sunfaded/Toka) | アーカイブ形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク ワンショット診断CLI。単一ネイティブバイナリ、v0.1.0リリース済み | Scala Native |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 純白/純黒のコントラストのみで作る依存なしCSSライブラリ。33個の.ct-*クラス | CSS |
 
 ---
 
@@ -56,6 +57,9 @@
 |:---|:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つき | 本番運用中（さくらのVPS） |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU描画のターミナルエミュレータ（alacritty との機能パリティを目標） | Scala Native開発中 |
+| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | S式・双方向型付け・エフェクト検査を備えた自作言語（Scala 3、JSバックエンド付き） | P0+P1実装済み |
+| [statute_city](https://github.com/sh-sunfaded/statute_city) | 法を自由に記述すると反映されるシティ建築シミュレーション（Unity、決定論的C#コアとバッチ検査付き） | 開発中 |
+| [zuse](https://github.com/sh-sunfaded/zuse) | 正しいドイツ語を1行ずつ解釈・実行する対話型処理系（Scala 3） | Phase 0+1 |
 
 ---
 

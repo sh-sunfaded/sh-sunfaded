@@ -39,10 +39,12 @@ Tools I use myself, published. Built with an emphasis on verification.
 |:---|:---|:---|
 | [rinka](https://github.com/sh-sunfaded/rinka) | Firefox read-only MCP connector. 19 tools, 8 security house rules | TypeScript / WebExtension |
 | [hotaru](https://github.com/sh-sunfaded/hotaru) | Request header observation MCP tool (mini version of rinka) | TypeScript |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | Static analysis tool that restores function boundaries from x64 PE exception metadata (.pdata) and verifies unwind info. Runs offline without executing targets | Python |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | Compares memory dumps at different timestamps of the same process and classifies pages into static / transient / encrypted | Python |
-| [Toka](https://github.com/sh-sunfaded/Toka) | Static unpacking of archive-format images. Decryption implemented as reversible transformation, with roundtrip verification | Python |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | Static analysis of x64 PE exception tables (.pdata) to recover function boundaries and exception handlers | Python |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | Compares multi-timestamp memory dumps and classifies static, transient, and encrypted regions | Python |
+| [Toka](https://github.com/sh-sunfaded/Toka) | Statically and offline unpacks KONN-format images through self-decoding packer and VM stages | Python |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linux memory leak one-shot diagnostic CLI. Single native binary, v0.1.0 released | Scala Native |
+
+The Sekka, Izayoi, and Toka tools connect in a memory-forensics workflow: Izayoi identifies changed regions, Toka unpacks them, and Sekka analyzes the resulting function tables.
 
 ---
 

@@ -49,6 +49,8 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 自分で作って運用しているプロジェクト：
 
+品質検査: SonarCloud（SonarQube Cloud）で静的解析と Quality Gate を運用
+
 | プロジェクト | 何なのか | 状況 |
 |:---|:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つき | 本番運用中（さくらのVPS） |

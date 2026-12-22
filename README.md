@@ -1,4 +1,5 @@
-successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f)
+English | [日本語](README.ja.md)
+
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;24%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />
@@ -7,9 +8,9 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 <h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを開発中。
-  専門は言語処理系と低レイヤー。<br>
-  座右の銘は、得体の知れない優れた概念は凡人の枷になる。Zennにて技術発信、バグバウンティでも活動中。
+  Freelance engineer and CS student in Tokyo. I value design・verification・operation, and am building development and operation systems that assume AI.<br>
+  Specialties: language processors and low layers.<br>
+  My motto: superior concepts of unknown origin become shackles for ordinary people. I publish technology on Zenn and also active in bug bounties.
 </p>
 
 <p align="center">
@@ -21,7 +22,7 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 ---
 
-## 最近の動向
+## Recent Developments
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />
@@ -30,40 +31,40 @@ successfully downloaded text file (SHA: 70792b0f9f32e2e5b471813c37bddc284a75ec4f
 
 ---
 
-## Open Source Tools — 公開ツール群
+## Open Source Tools
 
-自分で活用しているツールを公開中。検証を重視して作っています。
+Tools I use myself, published. Built with an emphasis on verification.
 
-| ツール | 概要 | 技術 |
+| Tool | Overview | Tech |
 |:---|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを読み取り専用MCPコネクタ化。19工具、保安家規8箇条 | TypeScript / WebExtension |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | リクエストヘッダー観測MCPツール（rinka小型版） | TypeScript |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PE の例外メタデータ（.pdata）から関数境界を復元し、unwind 情報を検証する静的解析ツール。対象を実行せずオフラインで動く | Python |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
-| [Toka](https://github.com/sh-sunfaded/Toka) | アーカイブ形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク ワンショット診断CLI。単一ネイティブバイナリ、v0.1.0リリース済み | Scala Native |
+| [rinka](https://github.com/sh-sunfaded/rinka) | Firefox read-only MCP connector. 19 tools, 8 security house rules | TypeScript / WebExtension |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | Request header observation MCP tool (mini version of rinka) | TypeScript |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | Static analysis tool that restores function boundaries from x64 PE exception metadata (.pdata) and verifies unwind info. Runs offline without executing targets | Python |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | Compares memory dumps at different timestamps of the same process and classifies pages into static / transient / encrypted | Python |
+| [Toka](https://github.com/sh-sunfaded/Toka) | Static unpacking of archive-format images. Decryption implemented as reversible transformation, with roundtrip verification | Python |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linux memory leak one-shot diagnostic CLI. Single native binary, v0.1.0 released | Scala Native |
 
 ---
 
-## Projects — 自分のプロジェクト
+## Projects
 
-自分で作って運用しているプロジェクト：
+Projects I built and operate myself:
 
-品質検査: SonarCloud（SonarQube Cloud）で静的解析と Quality Gate を運用
+Quality inspection: static analysis and Quality Gate operation with SonarCloud (SonarQube Cloud)
 
-| プロジェクト | 何なのか | 状況 |
+| Project | What it is | Status |
 |:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つき | 本番運用中（さくらのVPS） |
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU描画のターミナルエミュレータ（alacritty との機能パリティを目標） | Scala Native開発中 |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | Memory REST API for AI agents. With evidence・history・audit | In production (Sakura VPS) |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU-rendered terminal emulator (aiming for feature parity with alacritty) | Under Scala Native development |
 
 ---
 
-## Try it — すぐ触れる
+## Try it
 
-代表作はコマンドを1つ打てば動きを確認できます。
+You can see the behavior of my representative work with a single command.
 
 ```sh
-# Mikoto: この環境で何が使えるかを判定（nix環境を前提とします）
+# Mikoto: judge what this environment can do (assumes a nix environment)
 nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
 mikoto probe
 ```

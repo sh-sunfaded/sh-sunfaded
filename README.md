@@ -37,13 +37,13 @@
 
 | ツール | 概要 | 技術 |
 |:---|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを読み取り専用MCPコネクタ化。19工具、保安家規8箇条 | TypeScript / WebExtension |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | リクエストヘッダー観測MCPツール（rinka小型版） | TypeScript |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PE の例外メタデータ（.pdata）から関数境界を復元し、unwind 情報を検証する静的解析ツール。対象を実行せずオフラインで動く | Python |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
-| [Toka](https://github.com/sh-sunfaded/Toka) | アーカイブ形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク ワンショット診断CLI。単一ネイティブバイナリ、v0.1.0リリース済み | Scala Native |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 純白/純黒のコントラストのみで作るCSSライブラリ。33個の.ct-*クラス | CSS |
+| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作するツール | TypeScript |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | 通信の内容を調べるツール | TypeScript |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | 実行ファイルを解析するツール | Python |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | メモリの状態を調べるツール | Python |
+| [Toka](https://github.com/sh-sunfaded/Toka) | 圧縮データを取り出すツール | Python |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | メモリの漏れを調べるツール | Scala |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 白黒だけで作るCSSライブラリ | CSS |
 
 ---
 
@@ -55,11 +55,11 @@
 
 | プロジェクト | 何なのか | 状況 |
 |:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIエージェント向け記憶REST API。根拠・履歴・監査つき | 本番運用中（さくらのVPS） |
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU描画のターミナルエミュレータ（alacritty との機能パリティを目標） | Scala Native開発中 |
-| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | S式・双方向型付け・エフェクト検査を備えた自作言語（Scala 3、JSバックエンド付き） | P0+P1実装済み |
-| [statute_city](https://github.com/sh-sunfaded/statute_city) | 法を自由に記述すると反映されるシティ建築シミュレーション（Unity、決定論的C#コアとバッチ検査付き） | 開発中 |
-| [zuse](https://github.com/sh-sunfaded/zuse) | 正しいドイツ語を1行ずつ解釈・実行する対話型処理系（Scala 3） | Phase 0+1 |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIのための記憶API | 運用中 |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | ターミナルエミュレータ | 開発中 |
+| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | 自作のプログラミング言語 | 開発中 |
+| [statute_city](https://github.com/sh-sunfaded/statute_city) | 法を書いて街づくりするゲーム | 開発中 |
+| [zuse](https://github.com/sh-sunfaded/zuse) | ドイツ語でプログラムするツール | 開発中 |
 
 ---
 

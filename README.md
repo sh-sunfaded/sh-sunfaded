@@ -43,7 +43,7 @@
 | [izayoi](https://github.com/sh-sunfaded/izayoi) | 同一プロセスの時点違いのメモリダンプを比較し、ページを static / transient / encrypted に分類 | Python |
 | [Toka](https://github.com/sh-sunfaded/Toka) | アーカイブ形式イメージの静的アンパック。復号を可逆変換として実装し、往復検証つき | Python |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linuxメモリリーク ワンショット診断CLI。単一ネイティブバイナリ、v0.1.0リリース済み | Scala Native |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 純白/純黒のコントラストのみで作る依存なしCSSライブラリ。33個の.ct-*クラス | CSS |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 純白/純黒のコントラストのみで作るCSSライブラリ。33個の.ct-*クラス | CSS |
 
 ---
 

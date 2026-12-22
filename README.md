@@ -37,13 +37,13 @@
 
 | ツール | 説明 |
 |:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | TypeScript製、Firefoxを操作する読み取り専用MCPコネクタ |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | TypeScript製、Firefoxの通信を記録するMCPツール |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | Python製、実行ファイルを静的に解析するツール |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | Python製、メモリダンプを比較するツール |
-| [Toka](https://github.com/sh-sunfaded/Toka) | Python製、圧縮イメージを静的に展開するツール |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリークを診断する単一バイナリ |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロCSSライブラリ |
+| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作する読み取り専用MCPコネクタ |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxの通信を記録するrinkaを補助するMCPツール |
+| [Sekka](https://github.com/sh-sunfaded/Sekka) | 実行ファイルを静的解析ツール |
+| [izayoi](https://github.com/sh-sunfaded/izayoi) | メモリダンプを比較ツール |
+| [Toka](https://github.com/sh-sunfaded/Toka) | 圧縮イメージの静的展開ツール |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリーク診断ツール |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロで表現するCSSライブラリ |
 
 ---
 
@@ -55,11 +55,11 @@
 
 | プロジェクト | 説明 | 状況 |
 |:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | TypeScript製、AIの記憶を保存するREST API | 運用中 |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIの記憶に信頼をつけて保存するREST API | 運用中 |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製GPU描画ターミナルエミュレータ | 開発中 |
-| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | Scala 3製、自作プログラミング言語 | 開発中 |
-| [statute_city](https://github.com/sh-sunfaded/statute_city) | Unity/C#製、法律を書いて街づくりするゲーム | 開発中 |
-| [zuse](https://github.com/sh-sunfaded/zuse) | Scala 3製、ドイツ語を実行する処理系 | 開発中 |
+| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | S式と双方向型付けを採用したAIネイティブな自作プログラミング言語 | 開発中 |
+| [statute_city](https://github.com/sh-sunfaded/statute_city) | Unity製、法律を書いて街づくりするゲーム | 開発中 |
+| [zuse](https://github.com/sh-sunfaded/zuse) | ドイツ語をプログラミング言語として解釈・実行する処理系 | 開発中 |
 
 ---
 

@@ -2,15 +2,15 @@ English | [日本語](README.md)
 
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;24%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=AI-native+Game+Developer;Memory+API+in+Production;Reproducible+Definitions+%26+Multi-layer+Inspection" alt="Typing SVG" />
   </a>
 </p>
 
-<h3 align="center">Kennedy (sh-sunfaded)</h3>
+<h3 align="center">Kency (sh-sunfaded)</h3>
 <p align="center">
-  Freelance engineer and CS student in Tokyo. I value design・verification・operation, and am building development and operation systems that assume AI.<br>
+  Freelance engineer and CS student in Tokyo. I value design, verification, and operation, and am building development and operation systems that assume AI.<br>
   Specialties: language processors and low layers.<br>
-  My motto: superior concepts of unknown origin become shackles for ordinary people. I publish technology on Zenn and also active in bug bounties.
+  My motto: superior concepts of unknown origin become shackles for ordinary people. I publish technology on Zenn and am also active in bug bounties.
 </p>
 
 <p align="center">
@@ -22,12 +22,52 @@ English | [日本語](README.md)
 
 ---
 
-## Recent Developments
+## Featured — memory_api
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sh-sunfaded&theme=prussian" alt="Repos per Language" />
-</p>
+A memory REST API for AI agents that stores memories with evidence and history. In production myself.
+
+- **golden evaluation**: 30 verification questions, 0 wrong answers
+- **409 threshold 0.85**: Pair distribution measured for validity
+- **Production metrics**: rate limit / TTL scavenge
+- **Infrastructure**: Sakura VPS + AI Engine
+
+---
+
+## Next — Blindness Touch (AI×RPG)
+
+An RPG where player actions accumulate as multi-dimensional weights. In development with Unity + memory_api integration.
+
+- Initial state is a fully identical "unchanging baseline" with fixed random seed
+- Built-in SLM is limited to a closed proposal role, consistency guaranteed by game-side logic
+- Ending determination is deterministic via weight space thresholds and clustering
+- Two connections with memory_api (development + world memory)
+
+---
+
+## Skills
+
+| Tech | Level | Related Projects |
+|:---|:---|:---|
+| Unity / C# | In progress | Blindness Touch |
+| TypeScript / React | daily | rinka, hotaru, myweb |
+| Python | daily | memory_api, analysis tools |
+| Rust | strong | UmeLisp, zuse |
+| Scala Native | strong | Mikoto, Fluorite |
+| NixOS | daily | All dev environments |
+| GitHub Actions | daily | CI/CD all repos |
+
+---
+
+## Approach
+
+> "Making unstable things work through reproducible definitions (NixOS flake) and multi-layer mechanical inspection"
+
+| Layer | Method |
+|:---|:---|
+| Reproducible definitions | NixOS flake for environment pinning |
+| Change detection | env-check.sh idempotency, md5 ledger |
+| Recovery from failure | doctor one-command recovery, generations |
+| Artifact round-trip verification | sdist/wheel, npm tarball md5 matching |
 
 ---
 
@@ -35,35 +75,18 @@ English | [日本語](README.md)
 
 Tools I use myself, published. Built with an emphasis on verification.
 
-| Tool | Overview | Tech |
-|:---|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefox read-only MCP connector. 19 tools, 8 security house rules | TypeScript / WebExtension |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | Request header observation MCP tool (mini version of rinka) | TypeScript |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | Static analysis of x64 PE exception tables (.pdata) to recover function boundaries and exception handlers | Python |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | Compares multi-timestamp memory dumps and classifies static, transient, and encrypted regions | Python |
-| [Toka](https://github.com/sh-sunfaded/Toka) | Statically and offline unpacks KONN-format images through self-decoding packer and VM stages | Python |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linux memory leak one-shot diagnostic CLI. Single native binary, v0.1.0 released | Scala Native |
-
-The Sekka, Izayoi, and Toka tools connect in a memory-forensics workflow: Izayoi identifies changed regions, Toka unpacks them, and Sekka analyzes the resulting function tables.
-
----
-
-## Projects
-
-Projects I built and operate myself:
-
-Quality inspection: static analysis and Quality Gate operation with SonarCloud (SonarQube Cloud)
-
-| Project | What it is | Status |
-|:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | Memory REST API for AI agents. With evidence・history・audit | In production (Sakura VPS) |
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | GPU-rendered terminal emulator (aiming for feature parity with alacritty) | Under Scala Native development |
+| Tool | Overview |
+|:---|:---|
+| [rinka](https://github.com/sh-sunfaded/rinka) | Firefox read-only MCP connector |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | Request header observation MCP tool (mini version of rinka) |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linux memory leak one-shot diagnostic CLI. Single native binary, v0.1.0 released |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | A CSS library that expresses everything in monochrome |
 
 ---
 
 ## Try it
 
-You can see the behavior of my representative work with a single command.
+You can see the behavior with a single command.
 
 ```sh
 # Mikoto: judge what this environment can do (assumes a nix environment)
@@ -73,4 +96,15 @@ mikoto probe
 
 ---
 
-## Writing & Community
+## Writing
+
+I publish technical articles on [Zenn](https://zenn.dev/sunfaded).
+
+---
+
+## Recent Developments
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sh-sunfaded&theme=prussian" alt="Repos per Language" />
+</p>

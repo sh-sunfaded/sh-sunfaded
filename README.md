@@ -1,14 +1,14 @@
-[English](README.en.md) | 日本語
+# English | [日本語](README.md)
 
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Freelance+Engineer+%26+OSS+Developer;Shipping+tools+the+community+actually+uses;25%2B+public+repos%2C+countless+experiments%2C+one+coffee" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2600&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=AI-native+Game+Developer;Memory+API+in+Production;Reproducible+Definitions+%26+Multi-layer+Inspection" alt="Typing SVG" />
   </a>
 </p>
 
-<h3 align="center">Kennedy (sh-sunfaded)</h3>
+<h3 align="center">米山賢伸 (sh-sunfaded)</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを開発中。
+  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを開発中。<br>
   専門は言語処理系と低レイヤー。<br>
   座右の銘は、得体の知れない優れた概念は凡人の枷になる。Zennにて技術発信、バグバウンティでも活動中。
 </p>
@@ -22,16 +22,56 @@
 
 ---
 
-## 最近の動向
+## Featured — memory_api
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sh-sunfaded&theme=prussian" alt="Repos per Language" />
-</p>
+AIエージェントの記憶に「根拠と履歴」を付けて保存するREST API。自分で本番運用しています。
+
+- **golden評価**: 検証30問・誤答0
+- **409閾値0.85**: 全ペア分布実測による妥当性確認
+- **本番実測**: rate limit / TTL scavenge
+- **インフラ**: Saura VPS + AI Engine
 
 ---
 
-## Open Source Tools — 公開ツール群
+## Next — Blindness Touch (AI×RPG)
+
+プレイヤーの行動が多次元の重みとして蓄積されるRPG。Unity + memory_api 連携で開発中。
+
+- 初期状態は乱数シード固定で完全同一の「変わらない基準点」
+- 組み込みSLMは閉じた提案役に限定、整合性はゲーム側ロジックが担保
+- エンディング判定は重み空間の閾値とクラスタリングで決定論的
+- memory_api との2接続（開発面 + 世界記憶）
+
+---
+
+## Skills
+
+| 技術 | レベル | 関連プロジェクト |
+|:---|:---|:---|
+| Unity / C# | 製作中 | Blindness Touch |
+| TypeScript / React | daily | rinka, hotaru, myweb |
+| Python | daily | memory_api, 解析ツール |
+| Rust | strong | UmeLisp, zuse |
+| Scala Native | strong | Mikoto, Fluorite |
+| NixOS | daily | 全開発環境 |
+| GitHub Actions | daily | CI/CD 全 repo |
+
+---
+
+## Approach
+
+> 「安定性の低いものを、再現性のある定義(NixOS flake)と多層の機械検査で成り立たせる」
+
+| 層 | 手法 |
+|:---|:---|
+| 定義の再現性 | NixOS flake で環境を固定 |
+| 変化の検知 | env-check.sh イディポテンシー、md5 台帳 |
+| 障害からの復帰 | doctor の1コマンド復帰・世代管理 |
+| 成果物の往復検証 | sdist/wheel・npm tarball の md5 照合 |
+
+---
+
+## Open Source Tools
 
 自分で活用しているツールを公開中。検証を重視して作っています。
 
@@ -39,35 +79,14 @@
 |:---|:---|
 | [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作する読み取り専用MCPコネクタ |
 | [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxの通信を記録するrinkaを補助するMCPツール |
-| [Sekka](https://github.com/sh-sunfaded/Sekka) | x64 PEの例外テーブル(.pdata)から関数境界・例外ハンドラを静的解析 |
-| [izayoi](https://github.com/sh-sunfaded/izayoi) | 複数時点のメモリダンプを比較し、静的・一時的に書き換わる・暗号化領域を分類 |
-| [Toka](https://github.com/sh-sunfaded/Toka) | KONN形式イメージを、自己復号パッカーとVM展開まで静的・オフラインで展開 |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリーク診断ツール |
 | [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロで表現するCSSライブラリ |
-
-Sekka・izayoi・Tokaの「雪月花」3工具は、izayoiで変化点を特定→Tokaで展開→Sekkaで関数表を引き、メモリフォレンジックの流れで連携します。
-
----
-
-## Projects — 自分のプロジェクト
-
-自分で作って運用しているプロジェクト：
-
-品質検査: SonarCloud（SonarQube Cloud）で静的解析と Quality Gate を運用
-
-| プロジェクト | 説明 | 状況 |
-|:---|:---|:---|
-| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIの記憶に信頼をつけて保存するREST API | 運用中 |
-| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製GPU描画ターミナルエミュレータ | 開発中 |
-| [ume-lisp](https://github.com/sh-sunfaded/ume-lisp) | S式と双方向型付けを採用したAIネイティブな自作プログラミング言語 | 開発中 |
-| [statute_city](https://github.com/sh-sunfaded/statute_city) | Unity製、法律を書いて街づくりするゲーム | 開発中 |
-| [zuse](https://github.com/sh-sunfaded/zuse) | ドイツ語をプログラミング言語として解釈・実行する処理系 | 開発中 |
 
 ---
 
 ## Try it — すぐ触れる
 
-代表作はコマンドを1つ打てば動きを確認できます。
+コマンドを1つ打てば動きを確認できます。
 
 ```sh
 # Mikoto: この環境で何が使えるかを判定（nix環境を前提とします）
@@ -77,4 +96,15 @@ mikoto probe
 
 ---
 
-## Writing & Community
+## Writing — 技術発信
+
+技術記事は [Zenn](https://zenn.dev/sunfaded) で公開しています。
+
+---
+
+## Recent Developments
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sh-sunfaded&theme=prussian" alt="Repos per Language" />
+</p>

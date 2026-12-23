@@ -50,8 +50,8 @@ An RPG where player actions accumulate as multi-dimensional weights. In developm
 |:---|:---|:---|
 | Unity / C# | In progress | Blindness Touch |
 | TypeScript / React | daily | rinka, hotaru |
-| Python | daily | memory_api, analysis tools |
-| Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
+| Python | daily | memory_api |
+| Scala / Scala Native | strong | UmeLisp, Mikoto |
 | Scala.js | daily | myweb |
 | NixOS | daily | All dev environments |
 | GitHub Actions | daily | CI/CD all repos |

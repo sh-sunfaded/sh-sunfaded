@@ -52,7 +52,7 @@ AIエージェントの記憶に「根拠と履歴」を付けて保存するRES
 | TypeScript / React | daily | rinka, hotaru |
 | Python | daily | memory_api |
 | Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
-| Scala.js | daily | myweb |
+| Scala.js | daily | — |
 | NixOS | daily | 全開発環境 |
 | GitHub Actions | daily | CI/CD 全 repo |
 

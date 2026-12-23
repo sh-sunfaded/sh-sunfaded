@@ -51,8 +51,8 @@ AIエージェントの記憶に「根拠と履歴」を付けて保存するRES
 | Unity / C# | 製作中 | Blindness Touch |
 | TypeScript / React | daily | rinka, hotaru, myweb |
 | Python | daily | memory_api, 解析ツール |
-| Rust | strong | UmeLisp, zuse |
-| Scala Native | strong | Mikoto, Fluorite |
+| Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
+| Scala.js | daily | myweb, safe-memo |
 | NixOS | daily | 全開発環境 |
 | GitHub Actions | daily | CI/CD 全 repo |
 

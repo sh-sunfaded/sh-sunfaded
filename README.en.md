@@ -52,7 +52,7 @@ An RPG where player actions accumulate as multi-dimensional weights. In developm
 | TypeScript / React | daily | rinka, hotaru |
 | Python | daily | memory_api, analysis tools |
 | Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
-| Scala.js | daily | myweb, safe-memo |
+| Scala.js | daily | myweb |
 | NixOS | daily | All dev environments |
 | GitHub Actions | daily | CI/CD all repos |
 

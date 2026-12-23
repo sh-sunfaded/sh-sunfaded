@@ -49,7 +49,7 @@ AIエージェントの記憶に「根拠と履歴」を付けて保存するRES
 | 技術 | レベル | 関連プロジェクト |
 |:---|:---|:---|
 | Unity / C# | 製作中 | Blindness Touch |
-| TypeScript / React | daily | rinka, hotaru, myweb |
+| TypeScript / React | daily | rinka, hotaru |
 | Python | daily | memory_api, 解析ツール |
 | Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
 | Scala.js | daily | myweb, safe-memo |

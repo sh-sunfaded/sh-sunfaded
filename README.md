@@ -1,4 +1,4 @@
-# English | [日本語](README.md)
+[English](README.en.md) | 日本語
 
 <p align="center">
   <a href="https://github.com/sh-sunfaded">
@@ -8,9 +8,9 @@
 
 <h3 align="center">米山賢伸 (sh-sunfaded)</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼CS学生。設計・検証・運用を重視し、AIを前提とした開発と運用の仕組みを開発中。<br>
-  専門は言語処理系と低レイヤー。<br>
-  座右の銘は、得体の知れない優れた概念は凡人の枷になる。Zennにて技術発信、バグバウンティでも活動中。
+  東京のフリーランスエンジニア兼CS学生。AIと一緒に開発するための道具や、プログラミング言語、ゲームを作っています。<br>
+  専門は言語処理系と低レイヤー。技術記事はZennに書いています。<br>
+  座右の銘は「得体の知れない優れた概念は凡人の枷になる」。バグバウンティでも活動中。
 </p>
 
 <p align="center">
@@ -20,88 +20,39 @@
   <a href="https://x.com/SH_mamanaranai"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
----
+## 主なプロジェクト
 
-## Featured — memory_api
-
-AIエージェントの記憶に「根拠と履歴」を付けて保存するREST API。自分で本番運用しています。
-
-- **golden評価**: 検証30問・誤答0
-- **409閾値0.85**: 全ペア分布実測による妥当性確認
-- **本番実測**: rate limit / TTL scavenge
-- **インフラ**: Saura VPS + AI Engine
-
----
-
-## Next — Blindness Touch (AI×RPG)
-
-プレイヤーの行動が多次元の重みとして蓄積されるRPG。Unity + memory_api 連携で開発中。
-
-- 初期状態は乱数シード固定で完全同一の「変わらない基準点」
-- 組み込みSLMは閉じた提案役に限定、整合性はゲーム側ロジックが担保
-- エンディング判定は重み空間の閾値とクラスタリングで決定論的
-- memory_api との2接続（開発面 + 世界記憶）
-
----
-
-## Skills
-
-| 技術 | レベル | 関連プロジェクト |
-|:---|:---|:---|
-| Unity / C# | 製作中 | Blindness Touch |
-| TypeScript / React | daily | rinka, hotaru |
-| Python | daily | memory_api |
-| Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
-| NixOS | daily | 全開発環境 |
-| GitHub Actions | daily | CI/CD 全 repo |
-
----
-
-## Approach
-
-> 「安定性の低いものを、再現性のある定義(NixOS flake)と多層の機械検査で成り立たせる」
-
-| 層 | 手法 |
+| 名前 | 内容 |
 |:---|:---|
-| 定義の再現性 | NixOS flake で環境を固定 |
-| 変化の検知 | env-check.sh イディポテンシー、md5 台帳 |
-| 障害からの復帰 | doctor の1コマンド復帰・世代管理 |
-| 成果物の往復検証 | sdist/wheel・npm tarball の md5 照合 |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | AIに長期記憶を持たせるAPI。根拠と変更履歴も残す |
+| [rinka](https://github.com/sh-sunfaded/rinka) | AIからFirefoxを読み取り・操作するMCPサーバー |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxが送ったリクエストのヘッダーをAIから読むMCPサーバー |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製の端末エミュレータ |
+| [Solfege](https://github.com/sh-sunfaded/solfege) | Scala Native製ゲーム向けのUIフレームワーク |
+| [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | AIが書くコードの間違いを減らすための、静的型付けのLisp |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | 動いているLinuxプロセスのメモリリークを調べるコマンド |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 白と黒だけで組むCSSライブラリ |
 
----
-
-## Open Source Tools
-
-自分で活用しているツールを公開中。検証を重視して作っています。
-
-| ツール | 説明 |
-|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefoxを操作する読み取り専用MCPコネクタ |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxの通信を記録するrinkaを補助するMCPツール |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Scala Native製、メモリリーク診断ツール |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | モノクロで表現するCSSライブラリ |
-
----
-
-## Try it — すぐ触れる
-
-コマンドを1つ打てば動きを確認できます。
+Nixがあれば、Mikotoはすぐに試せます。
 
 ```sh
-# Mikoto: この環境で何が使えるかを判定（nix環境を前提とします）
 nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
 mikoto probe
 ```
 
----
+## 開発中
 
-## Writing — 技術発信
+**Blindness Touch**: プレイヤーの行動の積み重ねで結末が変わるRPG。Unityで制作しています。
 
-技術記事は [Zenn](https://zenn.dev/sunfaded) で公開しています。
+## 使っている技術
 
----
-
-## Recent Developments
+| 技術 | 使っているもの |
+|:---|:---|
+| Scala / Scala Native | Fluorite、Solfege、UmeLisp、Mikoto |
+| TypeScript | memory_api、rinka、hotaru |
+| Python | [Nichika](https://github.com/sh-sunfaded/nichika) |
+| Unity / C# | Blindness Touch、[Statute City](https://github.com/sh-sunfaded/statute_city) |
+| NixOS | 普段の開発環境 |
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />

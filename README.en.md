@@ -8,9 +8,9 @@ English | [日本語](README.md)
 
 <h3 align="center">Kency (sh-sunfaded)</h3>
 <p align="center">
-  Freelance engineer and CS student in Tokyo. I value design, verification, and operation, and am building development and operation systems that assume AI.<br>
-  Specialties: language processors and low layers.<br>
-  My motto: superior concepts of unknown origin become shackles for ordinary people. I publish technology on Zenn and am also active in bug bounties.
+  Freelance engineer and CS student in Tokyo. I build tools for developing with AI, programming languages, and games.<br>
+  I specialize in language implementation and low-level programming, and write technical articles on Zenn.<br>
+  My motto: a brilliant idea you do not understand becomes a shackle. I also take part in bug bounties.
 </p>
 
 <p align="center">
@@ -20,88 +20,39 @@ English | [日本語](README.md)
   <a href="https://x.com/SH_mamanaranai"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
----
+## Projects
 
-## Featured — memory_api
-
-A memory REST API for AI agents that stores memories with evidence and history. In production myself.
-
-- **golden evaluation**: 30 verification questions, 0 wrong answers
-- **409 threshold 0.85**: Pair distribution measured for validity
-- **Production metrics**: rate limit / TTL scavenge
-- **Infrastructure**: Sakura VPS + AI Engine
-
----
-
-## Next — Blindness Touch (AI×RPG)
-
-An RPG where player actions accumulate as multi-dimensional weights. In development with Unity + memory_api integration.
-
-- Initial state is a fully identical "unchanging baseline" with fixed random seed
-- Built-in SLM is limited to a closed proposal role, consistency guaranteed by game-side logic
-- Ending determination is deterministic via weight space thresholds and clustering
-- Two connections with memory_api (development + world memory)
-
----
-
-## Skills
-
-| Tech | Level | Related Projects |
-|:---|:---|:---|
-| Unity / C# | In progress | Blindness Touch |
-| TypeScript / React | daily | rinka, hotaru |
-| Python | daily | memory_api |
-| Scala / Scala Native | strong | UmeLisp, Fluorite, Mikoto, Solfege |
-| NixOS | daily | All dev environments |
-| GitHub Actions | daily | CI/CD all repos |
-
----
-
-## Approach
-
-> "Making unstable things work through reproducible definitions (NixOS flake) and multi-layer mechanical inspection"
-
-| Layer | Method |
+| Name | What it is |
 |:---|:---|
-| Reproducible definitions | NixOS flake for environment pinning |
-| Change detection | env-check.sh idempotency, md5 ledger |
-| Recovery from failure | doctor one-command recovery, generations |
-| Artifact round-trip verification | sdist/wheel, npm tarball md5 matching |
+| [memory_api](https://github.com/sh-sunfaded/memory_api) | An API that gives AI long-term memory, with evidence and history |
+| [rinka](https://github.com/sh-sunfaded/rinka) | An MCP server that lets an AI read and operate Firefox |
+| [hotaru](https://github.com/sh-sunfaded/hotaru) | An MCP server that lets an AI read the request headers Firefox sent |
+| [Fluorite](https://github.com/sh-sunfaded/Fluorite) | A terminal emulator written in Scala Native |
+| [Solfege](https://github.com/sh-sunfaded/solfege) | A UI framework for games written in Scala Native |
+| [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | A statically typed Lisp that catches mistakes in AI-written code |
+| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | A command that checks running Linux processes for memory leaks |
+| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | A CSS library in black and white only |
 
----
-
-## Open Source Tools
-
-Tools I use myself, published. Built with an emphasis on verification.
-
-| Tool | Overview |
-|:---|:---|
-| [rinka](https://github.com/sh-sunfaded/rinka) | Firefox read-only MCP connector |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | Request header observation MCP tool (mini version of rinka) |
-| [Mikoto](https://github.com/sh-sunfaded/Mikoto) | Linux memory leak one-shot diagnostic CLI. Single native binary, v0.1.0 released |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | A CSS library that expresses everything in monochrome |
-
----
-
-## Try it
-
-You can see the behavior with a single command.
+With Nix, you can try Mikoto right away.
 
 ```sh
-# Mikoto: judge what this environment can do (assumes a nix environment)
 nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
 mikoto probe
 ```
 
----
+## In development
 
-## Writing
+**Blindness Touch**: an RPG whose ending depends on how the player has acted. Made with Unity.
 
-I publish technical articles on [Zenn](https://zenn.dev/sunfaded).
+## Tech I use
 
----
-
-## Recent Developments
+| Tech | Used in |
+|:---|:---|
+| Scala / Scala Native | Fluorite, Solfege, UmeLisp, Mikoto |
+| TypeScript | memory_api, rinka, hotaru |
+| Python | [Nichika](https://github.com/sh-sunfaded/nichika) |
+| Unity / C# | Blindness Touch, [Statute City](https://github.com/sh-sunfaded/statute_city) |
+| NixOS | Everyday development environment |
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh-sunfaded&theme=prussian" alt="Most Commit Language" />

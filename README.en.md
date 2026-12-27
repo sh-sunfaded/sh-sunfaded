@@ -25,6 +25,7 @@ English | [日本語](README.md)
 | Name | What it is |
 |:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | An API that gives AI long-term memory, with evidence and history |
+| [notification_client](https://github.com/sh-sunfaded/notification_client) | A daemon that sends Discord and RSS updates to Linux desktop notifications |
 | [rinka](https://github.com/sh-sunfaded/rinka) | An MCP server that lets an AI read and operate Firefox |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | A terminal emulator written in Scala Native |
 | [Solfege](https://github.com/sh-sunfaded/solfege) | A UI framework for games written in Scala Native |
@@ -48,6 +49,7 @@ mikoto probe
 |:---|:---|
 | Scala / Scala Native | Fluorite, Solfege, UmeLisp, Mikoto |
 | TypeScript | memory_api, rinka |
+| Go | notification_client, rinka |
 | Unity / C# | Blindness Touch, [Statute City](https://github.com/sh-sunfaded/statute_city) |
 | NixOS | Everyday development environment |
 

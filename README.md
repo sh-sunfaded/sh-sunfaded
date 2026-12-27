@@ -26,12 +26,10 @@
 |:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | AIに長期記憶を持たせるAPI。根拠と変更履歴も残す |
 | [rinka](https://github.com/sh-sunfaded/rinka) | AIからFirefoxを読み取り・操作するMCPサーバー |
-| [hotaru](https://github.com/sh-sunfaded/hotaru) | Firefoxが送ったリクエストのヘッダーをAIから読むMCPサーバー |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製の端末エミュレータ |
 | [Solfege](https://github.com/sh-sunfaded/solfege) | Scala Native製ゲーム向けのUIフレームワーク |
 | [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | AIが書くコードの間違いを減らすための、静的型付けのLisp |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | 動いているLinuxプロセスのメモリリークを調べるコマンド |
-| [contrast-css](https://github.com/sh-sunfaded/contrast-css) | 白と黒だけで組むCSSライブラリ |
 
 Nixがあれば、Mikotoはすぐに試せます。
 
@@ -49,8 +47,7 @@ mikoto probe
 | 技術 | 使っているもの |
 |:---|:---|
 | Scala / Scala Native | Fluorite、Solfege、UmeLisp、Mikoto |
-| TypeScript | memory_api、rinka、hotaru |
-| Python | [Nichika](https://github.com/sh-sunfaded/nichika) |
+| TypeScript | memory_api、rinka |
 | Unity / C# | Blindness Touch、[Statute City](https://github.com/sh-sunfaded/statute_city) |
 | NixOS | 普段の開発環境 |
 

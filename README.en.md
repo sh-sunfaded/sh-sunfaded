@@ -6,7 +6,7 @@ English | [日本語](README.md)
   </a>
 </p>
 
-<h3 align="center">Kency (sh-sunfaded)</h3>
+<h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
   Freelance engineer and CS student in Tokyo. I build tools for developing with AI, programming languages, and games.<br>
   I specialize in language implementation and low-level programming, and write technical articles on Zenn.<br>

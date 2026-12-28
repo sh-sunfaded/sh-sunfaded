@@ -6,7 +6,7 @@
   </a>
 </p>
 
-<h3 align="center">米山賢伸 (sh-sunfaded)</h3>
+<h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
   東京のフリーランスエンジニア兼`CS`学生。AIと一緒に開発するための道具や、プログラミング言語、ゲームを作っています。<br>
   専門は言語処理系と低レイヤー。技術記事はZennに書いています。<br>
@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://zenn.dev/sunfaded"><img src="https://img.shields.io/badge/Zenn-3EA8FF?style=flat&logo=zenn&logoColor=white" alt="Zenn" /></a>
   <a href="https://github.com/sh-sunfaded"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://myweb-six-self.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=flat" alt="Portfolio" /></a>
+  <a href="https://myworks-975975427236.asia-northeast1.run.app/"><img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=flat" alt="Portfolio" /></a>
   <a href="https://x.com/SH_mamanaranai"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -32,7 +32,7 @@
 | [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | AIが書くコードの間違いを減らすための、静的型付けのLisp |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | 動いているLinuxプロセスのメモリリークを調べるコマンド |
 
-Nixがあれば、Mikotoはすぐに試せます。
+Nixがあれば、`Mikoto`はすぐに試せます。
 
 ```sh
 nix profile add --no-write-lock-file github:sh-sunfaded/Mikoto#mikoto
@@ -41,16 +41,16 @@ mikoto probe
 
 ## 開発中
 
-**Blindness Touch**: プレイヤーの行動の積み重ねで結末が変わるRPG。Unityで制作しています。
+**Statute City**: プレイヤーが法を箇条書きで書き込むと、ゲームが解釈して市に反映するシミュレーション。Unityで制作中です。
 
 ## 使っている技術
 
 | 技術 | 使っているもの |
 |:---|:---|
-| Scala / Scala Native | Fluorite、Solfege、UmeLisp、Mikoto |
+| Scala / Scala Native | `Fluorite`、`Solfege`、`UmeLisp`、`Mikoto` |
 | TypeScript | memory_api、rinka |
 | Go | notification_client、rinka |
-| Unity / C# | Blindness Touch、[Statute City](https://github.com/sh-sunfaded/statute_city) |
+| Unity / C# | [Statute City](https://github.com/sh-sunfaded/statute_city) |
 | NixOS | 普段の開発環境 |
 
 <p align="center">

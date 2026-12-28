@@ -25,12 +25,12 @@ English | [日本語](README.md)
 | Name | What it is |
 |:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | An API that gives AI long-term memory, with evidence and history |
-| [notification_client](https://github.com/sh-sunfaded/notification_client) | A daemon that sends Discord and RSS updates to Linux desktop notifications |
 | [rinka](https://github.com/sh-sunfaded/rinka) | An MCP server that lets an AI read and operate Firefox |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | A terminal emulator written in Scala Native |
 | [Solfege](https://github.com/sh-sunfaded/solfege) | A UI framework for games written in Scala Native |
 | [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | A statically typed Lisp that catches mistakes in AI-written code |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | A command that checks running Linux processes for memory leaks |
+| [go-text-lint](https://github.com/sh-sunfaded/go-text-lint) | A Japanese text corruption detector (stray simplified Chinese, full-width alphanumerics) as an HTTP API, MCP server and CLI |
 
 With Nix, you can try Mikoto right away.
 
@@ -49,7 +49,7 @@ mikoto probe
 |:---|:---|
 | Scala / Scala Native | Fluorite, Solfege, UmeLisp, Mikoto |
 | TypeScript | memory_api, rinka |
-| Go | notification_client, rinka |
+| Go | notification_client, rinka, go-text-lint |
 | Unity / C# | [Statute City](https://github.com/sh-sunfaded/statute_city) |
 | NixOS | Everyday development environment |
 

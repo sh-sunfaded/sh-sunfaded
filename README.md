@@ -8,7 +8,7 @@
 
 <h3 align="center">Kennedy (sh-sunfaded)</h3>
 <p align="center">
-  東京のフリーランスエンジニア兼`CS`学生。AIと一緒に開発するための道具や、プログラミング言語、ゲームを作っています。<br>
+  東京のフリーランスエンジニア兼CS学生。AIと一緒に開発するための道具や、プログラミング言語、ゲームを作っています。<br>
   専門は言語処理系と低レイヤー。技術記事はZennに書いています。<br>
   座右の銘は「得体の知れない優れた概念は凡人の枷になる」。バグバウンティでも活動中。
 </p>
@@ -25,12 +25,12 @@
 | 名前 | 内容 |
 |:---|:---|
 | [memory_api](https://github.com/sh-sunfaded/memory_api) | AIに長期記憶を持たせるAPI。根拠と変更履歴も残す |
-| [notification_client](https://github.com/sh-sunfaded/notification_client) | Discordと`RSS`の更新をLinuxデスクトップへ通知する常駐プログラム |
 | [rinka](https://github.com/sh-sunfaded/rinka) | AIからFirefoxを読み取り・操作するMCPサーバー |
 | [Fluorite](https://github.com/sh-sunfaded/Fluorite) | Scala Native製の端末エミュレータ |
 | [Solfege](https://github.com/sh-sunfaded/solfege) | Scala Native製ゲーム向けのUIフレームワーク |
 | [UmeLisp](https://github.com/sh-sunfaded/ume-lisp) | AIが書くコードの間違いを減らすための、静的型付けのLisp |
 | [Mikoto](https://github.com/sh-sunfaded/Mikoto) | 動いているLinuxプロセスのメモリリークを調べるコマンド |
+| [go-text-lint](https://github.com/sh-sunfaded/go-text-lint) | 日本語の文言破損(簡体字混入・全角英数など)を検出するHTTP API・MCPサーバー・CLI |
 
 Nixがあれば、`Mikoto`はすぐに試せます。
 
@@ -48,8 +48,8 @@ mikoto probe
 | 技術 | 使っているもの |
 |:---|:---|
 | Scala / Scala Native | `Fluorite`、`Solfege`、`UmeLisp`、`Mikoto` |
-| TypeScript | memory_api、rinka |
-| Go | notification_client、rinka |
+| TypeScript | `memory_api`、`rinka` |
+| Go | `notification_client`、`rinka`、`go-text-lint` |
 | Unity / C# | [Statute City](https://github.com/sh-sunfaded/statute_city) |
 | NixOS | 普段の開発環境 |
 
